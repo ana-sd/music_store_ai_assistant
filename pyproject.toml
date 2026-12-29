@@ -1,5 +1,5 @@
 [project]
-name = "music-store-ai-assistant"
+name = "music_store_ai_assistant"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-music-store-ai-assistant = "music_store_ai_assistant:main"
+music_store_ai_assistant = "music_store_ai_assistant:main"
 
 [build-system]
 requires = ["uv_build>=0.12.18,<0.13.0"]
